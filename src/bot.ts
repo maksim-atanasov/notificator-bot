@@ -53,14 +53,6 @@ async function sendBroadcast(message: string) {
 }
 
 // Розсилка о 12:00 будні (пн=1, пт=5)
-cron.schedule('46 12 * * *', () => {
-  console.log('⏰ Розсилка о 12:00');
-  sendBroadcast(
-    'Таймер⏰: https://work.maxopen.com.ua/account/tasks/640\n\nМит☎️: https://meet.jit.si/KiberGodTeamDailyMeeting',
-  );
-});
-
-// Розсилка о 12:00 будні (пн=1, пт=5)
 cron.schedule('0 12 * * 1-5', () => {
   console.log('⏰ Розсилка о 12:00');
   sendBroadcast(
